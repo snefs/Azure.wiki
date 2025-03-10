@@ -1,9 +1,15 @@
-Welcome to the Azure landing page. This is maintained by Sander Nefs and aims to have a list of tools/frameworks that are relevant for engagements at customers of [ITConnector](https://it-connector.com/). 
+# Welcome to the ITConnector - Azure Integration experts landing page!
 
-![ITConnectorLogo](https://github.com/user-attachments/assets/1e17a532-a004-4aed-a395-58b8c5d0e960)
+<img src="https://github.com/user-attachments/assets/1e17a532-a004-4aed-a395-58b8c5d0e960" alt="https://www.it-connector.com" width="100"/>
 
+We from [ITConnector](https://www.it-connector.com) provides various services throughout the whole project and can be involved before-during-after project initiation and help with the solution architecture as well as the technological gatekeepers of the enterprise architecture. We have a broad experience in complex integration projects and can act as the liaison between business and IT. 
 
-Feel free to use this and suggest improvements.
+This page is maintained by Sander Nefs and aims to have actionable content with tools/frameworks that are relevant for engagements at customers of [ITConnector](https://it-connector.com/). These can be used for:
+- Cloud Assessment
+- Cloud Architecture design
+- Cloud Adoption (contains all steps)
+
+<img src="https://github.com/user-attachments/assets/9b305cf7-8689-456a-9835-b264597cfe6e" alt="https://www.it-connector.com" width="750"/>
 
 # AzureContent
 Public content aimed to help with Azure challenges. 
