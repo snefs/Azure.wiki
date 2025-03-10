@@ -1,5 +1,8 @@
 Welcome to the Azure landing page. This is maintained by Sander Nefs and aims to have a list of tools/frameworks that are relevant for engagements at customers of [ITConnector](https://it-connector.com/). 
 
+![ITConnectorLogo](https://github.com/user-attachments/assets/1e17a532-a004-4aed-a395-58b8c5d0e960)
+
+
 Feel free to use this and suggest improvements.
 
 # AzureContent
