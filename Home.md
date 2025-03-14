@@ -46,6 +46,7 @@ Public content aimed to help with Azure challenges.
 
 
 # Courses
+- [Kubernetes - Nice hands on lab](https://learn.microsoft.com/en-us/training/modules/project-deploy-applications-azure-kubernetes-service/)
 - [AI for Beginners (this one](https://github.com/microsoft/ai-for-beginners)
 - [Data Science for Beginners](https://github.com/microsoft/Data-Science-For-Beginners)
 - [IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners)
