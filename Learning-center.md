@@ -12,7 +12,7 @@
   
 # Recipes for specific problems
 
-## Infrastructure as code
+## BICEP Infrastructure as code
 Several initiatives that could help getting around common challenges
 
 ### Blogs
