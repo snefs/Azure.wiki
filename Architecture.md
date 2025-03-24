@@ -2,8 +2,11 @@
 
 ## References
 [Azure architecture center](https://learn.microsoft.com/en-us/azure/architecture/)
+
 [Cloud provider comparison Azure-AWS-GCP](https://www.cloudwards.net/aws-vs-azure-vs-google/)
-[Cloud providers](https://www.digitalocean.com/resources/articles/azure-alternatives)
+
+[Azure alternatives](https://www.digitalocean.com/resources/articles/azure-alternatives)
+
 
 ## Design 
 Several links that can help defining / documenting architectural high level diagrams
