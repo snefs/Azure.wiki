@@ -1,6 +1,6 @@
 # Architecture
 
-## References
+## Cloud providers
 [Azure architecture center](https://learn.microsoft.com/en-us/azure/architecture/)
 
 [Cloud provider comparison Azure-AWS-GCP](https://www.cloudwards.net/aws-vs-azure-vs-google/)
@@ -15,6 +15,7 @@ Several links that can help defining / documenting architectural high level diag
  - ## [Azure visualizer](https://dev.to/prateeksingh/azure-visualizer-automated-diagrams-using-powershell-1m95)
  - ## [BrainBoard - Design->deploy](https://www.brainboard.co/)
  - ## [Collaboration](https://excalidraw.com/)
+
 
 ## Governance
 Several links that help you maintain/manage your Azure environment  
