@@ -1,7 +1,6 @@
 
 
-(Microsoft) AI Frameworks
-
+# Microsoft
 | **Framework/Platform**           | **Description**                                                                                                                                                                                                                                         | **Last Update** |
 |----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
 | **Azure OpenAI Service**         | Provides API access to OpenAI's advanced models like GPT-4, Codex, and DALL·E, enabling tasks such as text generation, code completion, and image creation. Hosted on Azure for scalability and security.                                               | January 2025 ([reuters.com](https://www.reuters.com/technology/artificial-intelligence/microsoft-rolls-out-deepseeks-ai-model-azure-2025-01-29/?utm_source=chatgpt.com)) |
