@@ -1,4 +1,4 @@
-# Welcome to the ITConnector - Azure Integration experts landing page!
+# IT-Connector.com - Azure Integration experts landing page!
 
 <img src="https://github.com/user-attachments/assets/1e17a532-a004-4aed-a395-58b8c5d0e960" alt="https://www.it-connector.com" width="100"/>
 
