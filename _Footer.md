@@ -1,1 +1,3 @@
-![ITConnectorLogo](https://github.com/user-attachments/assets/2219212e-ef33-43b1-bd91-d3de09e00e08)
+Content maintained by [ITConnector b.v.](https://www.it-connector.com)
+
+![ITConnectorLogo_small](https://github.com/user-attachments/assets/af9751ca-d27f-4457-b7a6-7f772cb7fb71)
